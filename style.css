@@ -1,0 +1,151 @@
+/* Variáveis com a paleta institucional da WEG */
+:root {
+    --weg-azul-principal: #00579D;
+    --weg-azul-escuro: #003B6F;
+    --weg-azul-claro: #E6F0F8;
+    --weg-fundo: #F4F6F9;
+    --weg-branco: #FFFFFF;
+    --weg-texto-principal: #1E293B;
+    --weg-texto-secundario: #475569;
+    --weg-borda: #CBD5E1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--weg-fundo);
+    color: var(--weg-texto-principal);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background: linear-gradient(135deg, var(--weg-azul-escuro) 0%, var(--weg-azul-principal) 100%);
+    color: var(--weg-branco);
+    padding: 48px 0;
+    margin-bottom: 32px;
+    border-bottom: 5px solid #0072CE;
+}
+
+.tag-local {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+}
+
+.cabecalho h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.05rem;
+    color: #E2E8F0;
+    max-width: 720px;
+}
+
+/* Cards de conteúdo */
+.card {
+    background-color: var(--weg-branco);
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 59, 111, 0.06);
+    border-top: 4px solid var(--weg-azul-principal);
+}
+
+.card h2 {
+    color: var(--weg-azul-escuro);
+    font-size: 1.4rem;
+    margin-bottom: 14px;
+}
+
+.descricao-secao {
+    color: var(--weg-texto-secundario);
+    margin-bottom: 20px;
+}
+
+/* Grid de explicação das funções */
+.grid-funcoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.bloco-funcao {
+    background-color: var(--weg-fundo);
+    border: 1px solid var(--weg-borda);
+    border-left: 4px solid var(--weg-azul-principal);
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.bloco-funcao h3 {
+    color: var(--weg-azul-principal);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.bloco-funcao p {
+    font-size: 0.93rem;
+    color: var(--weg-texto-secundario);
+}
+
+code {
+    background-color: var(--weg-azul-claro);
+    color: var(--weg-azul-escuro);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.88em;
+    font-weight: 600;
+}
+
+/* Seção de destaque do CentroWEG */
+.destaque-local {
+    background-color: var(--weg-azul-claro);
+    border-top: 4px solid var(--weg-azul-escuro);
+}
+
+.lista-detalhes {
+    list-style: none;
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.lista-detalhes li {
+    background-color: var(--weg-branco);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    border: 1px solid var(--weg-borda);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--weg-azul-escuro);
+    color: #CBD5E1;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}

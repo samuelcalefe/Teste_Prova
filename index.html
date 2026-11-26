@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação: Sistema de Cadastro de Motores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <span class="tag-local">CentroWEG • SENAI | Jaraguá do Sul - SC</span>
+            <h1>Sistema de Cadastro de Motores</h1>
+            <p class="subtitulo">Documentação técnica da aplicação monolítica em Python utilizando arrays em memória e programação procedural.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>Sobre o Projeto</h2>
+            <p>
+                Este software foi desenvolvido para simular o gerenciamento básico de motores elétricos via terminal (CLI). 
+                Para fins de prototipagem rápida e testes de lógica de programação, toda a aplicação foi estruturada de forma 
+                <strong>monolítica em um único arquivo</strong>, dispensando bancos de dados externos e utilizando estruturas nativas do Python.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Arquitetura e Funcionamento do Código</h2>
+            <p class="descricao-secao">O script divide as responsabilidades em funções independentes que manipulam uma estrutura central de dados:</p>
+
+            <div class="grid-funcoes">
+                <div class="bloco-funcao">
+                    <h3>Armazenamento em Memória</h3>
+                    <p>Utiliza uma lista global (<code>motores = []</code>) atuando como um array dinâmico. Cada motor inserido é armazenado como um dicionário contendo <code>id</code>, <code>modelo</code>, <code>fabricante</code>, <code>potencia_cv</code> e <code>tensao_v</code>.</p>
+                </div>
+
+                <div class="bloco-funcao">
+                    <h3><code>cadastrar_motor()</code></h3>
+                    <p>Captura as entradas do usuário e aplica blocos <code>try/except ValueError</code> para garantir que potência (CV) e tensão (V) sejam registrados apenas como valores numéricos válidos.</p>
+                </div>
+
+                <div class="bloco-funcao">
+                    <h3><code>listar_motores()</code></h3>
+                    <p>Percorre o array com um laço <code>for</code> e exibe todos os registros formatados. Caso a lista esteja vazia, retorna um aviso amigável sem interromper o programa.</p>
+                </div>
+
+                <div class="bloco-funcao">
+                    <h3><code>buscar_motor()</code></h3>
+                    <p>Aplica <em>List Comprehension</em> e normalização de texto (<code>.lower()</code>) para filtrar motores por trechos do modelo ou do fabricante.</p>
+                </div>
+
+                <div class="bloco-funcao">
+                    <h3><code>remover_motor()</code></h3>
+                    <p>Exibe os registros ativos, solicita o ID desejado e utiliza <code>enumerate()</code> combinado com <code>.pop()</code> para excluir o item específico da memória.</p>
+                </div>
+
+                <div class="bloco-funcao">
+                    <h3><code>main()</code> e Loop Principal</h3>
+                    <p>Controla o fluxo contínuo da aplicação através de um laço <code>while True</code>, roteando a escolha do menu para a respectiva função até que a opção de saída seja acionada.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card destaque-local">
+            <div class="info-local">
+                <h2>Contexto de Desenvolvimento</h2>
+                <p>
+                    Projeto desenvolvido durante as atividades de formação técnica no <strong>CentroWEG</strong> — 
+                    unidade educacional do <strong>SENAI</strong> localizada dentro do parque fabril da <strong>WEG</strong>, 
+                    em <strong>Jaraguá do Sul, Santa Catarina</strong>.
+                </p>
+                <ul class="lista-detalhes">
+                    <li><strong>Instituição:</strong> SENAI / CentroWEG</li>
+                    <li><strong>Localização:</strong> Jaraguá do Sul - SC</li>
+                    <li><strong>Tecnologias:</strong> Python 3 (Estruturas de Dados, Funções, CLI)</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>Desenvolvido no CentroWEG (SENAI) • Jaraguá do Sul - SC</p>
+        </div>
+    </footer>
+
+</body>
+</html>
